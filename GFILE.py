@@ -1,2 +1,2 @@
-a="vilas"
+a="A"
 print(a)
