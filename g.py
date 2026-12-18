@@ -1,0 +1,2 @@
+b = "patil"
+print(b)
